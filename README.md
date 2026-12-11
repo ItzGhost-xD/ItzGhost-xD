@@ -4,6 +4,8 @@
 
 ### `Backend Developer • Machine Learning • Cybersecurity`
 
+**Veyron Labs**
+
 [![GitHub](https://img.shields.io/badge/GitHub-ItzGhost--xD-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ItzGhost-xD)
 [![FruitGuard](https://img.shields.io/badge/Featured-FruitGuard-00c2ff?style=for-the-badge&logo=vercel&logoColor=white)](https://fruitguard-zeta.vercel.app)
 [![Profile Views](https://komarev.com/ghpvc/?username=ItzGhost-xD&color=00a6c7&style=for-the-badge&label=Profile+Views)](https://github.com/ItzGhost-xD)
@@ -24,7 +26,7 @@ I like building projects that go past the demo stage — APIs, bots, ML systems,
 
 <div align="center">
 
-![Contribution Snake](https://github.com/ItzGhost-xD/ItzGhost-xD/blob/output/github-snake-dark.svg)
+![Contribution Snake](https://raw.githubusercontent.com/ItzGhost-xD/ItzGhost-xD/output/github-snake-dark.svg)
 
 </div>
 
@@ -72,9 +74,19 @@ The 100% score was not the end of the project — the 18.95% result was the impo
 ### BatsyAPI
 A real-time Discord presence API with REST + WebSocket support, Redis caching, MongoDB analytics, Swagger docs, and deployment infrastructure.
 
-> Currently not running live, but the project remains part of my backend/infrastructure work.
+> Live and open to try: [demo](https://batsyapi.onrender.com/) · [docs](https://batsyapi.onrender.com/docs) · [health](https://batsyapi.onrender.com/health)
 
 [![BatsyAPI Repo](https://img.shields.io/badge/BatsyAPI-Repository-00a6c7?style=flat-square&logo=github&logoColor=white)](https://github.com/ItzGhost-xD/BatsyAPI)
+
+### UnSaid
+An anonymous library of lived experiences: no accounts, no profiles, no feeds. Built with Next.js, TypeScript and Supabase. Currently in first user testing. [Live site](https://unsaid-teal.vercel.app/)
+
+[![UnSaid Repo](https://img.shields.io/badge/UnSaid-Repository-00a6c7?style=flat-square&logo=github&logoColor=white)](https://github.com/ItzGhost-xD/UnSaid)
+
+### Ghost Agent
+A local-first coding assistant (FastAPI + Ollama) that reads and edits files in a sandboxed workspace, with path checks and token-protected APIs.
+
+[![Ghost Agent Repo](https://img.shields.io/badge/Ghost_Agent-Repository-00a6c7?style=flat-square&logo=github&logoColor=white)](https://github.com/ItzGhost-xD/ghost-agent)
 
 ### Smaller Builds
 
@@ -117,38 +129,8 @@ A real-time Discord presence API with REST + WebSocket support, Redis caching, M
 
 <br/>
 
-<img src="https://github-readme-stats-rust-gamma-48.vercel.app/api?username=ItzGhost-xD&hide_border=true&include_all_commits=true&show_icons=true&title_color=00c2ff&icon_color=00a6c7&text_color=c9d1d9&bg_color=0d1117" height="175" alt="GitHub stats"/>
-<img src="https://github-readme-stats-rust-gamma-48.vercel.app/api/top-langs/?username=ItzGhost-xD&hide_border=true&layout=compact&title_color=00c2ff&text_color=c9d1d9&bg_color=0d1117" height="175" alt="Top languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=ItzGhost-xD&hide_border=true&background=0D1117&ring=00C2FF&fire=00A6C7&currStreakLabel=00C2FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B8FA3" alt="GitHub streak"/>
-
-<br/>
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ItzGhost-xD&theme=github_dark" height="165" alt="GitHub stats summary"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ItzGhost-xD&theme=github_dark&utcOffset=4" height="165" alt="Productive time"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ItzGhost-xD&theme=github_dark" height="165" alt="Repositories per language"/>
-
-</div>
-
----
-
-## Trophies
-
-<div align="center">
-
-![Trophies](https://github-profile-trophy-gamma-bay.vercel.app/?username=ItzGhost-xD&theme=algolia&no-bg=true&no-frame=true&margin-w=10&column=7)
-
-</div>
-
----
-
-## Spotify
-
-<div align="center">
-
-[![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31r7eh7plcwx44hh3423vpwyowwq)](https://open.spotify.com/user/31r7eh7plcwx44hh3423vpwyowwq)
 
 </div>
 
@@ -161,6 +143,8 @@ A real-time Discord presence API with REST + WebSocket support, Redis caching, M
 Backend systems, machine learning, APIs, cybersecurity, or just building interesting things.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ItzGhost-xD)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nothimhacker.space-ec3399?style=flat-square&logo=googlechrome&logoColor=white)](https://www.nothimhacker.space)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/haiqa-shahzad-432b9b201/)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/839956251336245278)
 
 </div>
